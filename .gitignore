@@ -1,0 +1,11 @@
+firmware/.pio/
+firmware/.vscode/
+firmware/include/secrets.h
+__pycache__/
+out/
+.env
+
+# kept local, not pushed
+CLAUDE.md
+instructor.md
+report.tex
